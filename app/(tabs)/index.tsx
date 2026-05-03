@@ -7,7 +7,7 @@ const SafeAreaView = styled(RNSafeAreaView);
 export default function Index() {
   return (
     <SafeAreaView className="flex-1 bg-background p-5">
-      <Text className="text-xl font-bold text-success">
+      <Text className="text-4xl font-sans-extrabold text-primary">
         Welcome to Nativewind!
       </Text>
       <Link href={"/(tabs)/subscriptions"}>Go to subscriptions</Link>
